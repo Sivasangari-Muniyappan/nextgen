@@ -1,0 +1,461 @@
+/* Reset & basic styling */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background: #121212;
+  color: #e0e0e0;
+  line-height: 1.6;
+}
+
+a {
+  color: #4a90e2;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+.navbar {
+  background: #1f1f1f;
+  padding: 1rem 2rem;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 1.5rem;
+  justify-content: center;
+}
+
+.navbar a {
+  color: #e0e0e0;
+  font-weight: 600;
+  font-size: 1rem;
+  transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+  color: #82b1ff;
+}
+
+/* Hero Section */
+.hero {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  padding: 4rem 2rem;
+  gap: 2rem;
+  background: #181818;
+  border-radius: 8px;
+}
+
+.hero-text {
+  flex: 1 1 350px;
+  max-width: 600px;
+}
+
+.hero-text h1 {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.hero-text p {
+  font-size: 1.2rem;
+  margin-bottom: 2rem;
+  color: #bbb;
+}
+
+.btn {
+  background: #4a90e2;
+  color: white;
+  padding: 0.85rem 2rem;
+  border: none;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.btn:hover {
+  background: #357abd;
+}
+
+.hero-image {
+  flex: 1 1 300px;
+  max-width: 400px;
+}
+
+.hero-image img {
+  max-width: 100%;
+  border-radius: 8px;
+  box-shadow: 0 6px 15px rgba(74, 144, 226, 0.5);
+}
+
+/* Features Section */
+.features {
+  max-width: 900px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.features h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.feature-list {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  flex-wrap: nowrap; /* prevents wrapping to next line */
+  overflow-x: auto; /* add horizontal scroll if too wide */
+  padding-bottom: 1rem;
+}
+
+
+/* (.feature-list { 
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+  justify-content: center;
+})*/
+
+.feature-item {
+  background: #222;
+  padding: 1.5rem;
+  border-radius: 10px;
+  width: 220px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.7);
+   flex: 0 1 220px;
+  max-width: 220px;
+}
+
+
+.feature-item .icon {
+  font-size: 3rem;
+  margin-bottom: 1rem;
+  display: block;
+  color: #4a90e2;
+}
+
+.feature-item h3 {
+  font-size: 1.5rem;
+  margin-bottom: 0.5rem;
+  color: #fff;
+}
+
+.feature-item p {
+  font-size: 1rem;
+  color: #bbb;
+}
+
+/* Pricing Section */
+.pricing {
+  background: #181818;
+  padding: 3rem 1rem;
+  text-align: center;
+  border-radius: 8px;
+}
+
+.pricing h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #fff;
+}
+
+.pricing-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.card {
+  background: #222;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.7);
+  padding: 2rem 1.5rem;
+  width: 250px;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.card:hover {
+  transform: translateY(-10px);
+}
+
+.card.popular {
+  border: 3px solid #4a90e2;
+}
+
+.card h3 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #fff;
+}
+
+.price {
+  font-size: 2rem;
+  color: #4a90e2;
+  margin-bottom: 1.5rem;
+  font-weight: 700;
+}
+
+.card ul {
+  list-style: none;
+  text-align: left;
+  margin-bottom: 1.5rem;
+  color: #bbb;
+}
+
+.card ul li {
+  margin-bottom: 0.75rem;
+  padding-left: 1rem;
+  position: relative;
+}
+
+.card ul li::before {
+  content: "✓";
+  position: absolute;
+  left: 0;
+  color: #4a90e2;
+}
+
+.card button {
+  width: 100%;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.85rem;
+  border-radius: 6px;
+  font-weight: 600;
+  font-size: 1.1rem;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.card.active-clicked {
+  box-shadow: 0 0 15px 4px #4a90e2;
+  transform: translateY(-10px);
+  border-color: #4a90e2;
+}
+
+
+.card button:hover {
+  background: #357abd;
+}
+
+/* FAQ Section */
+.faq {
+  max-width: 700px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+}
+
+.faq h2 {
+  font-size: 2.5rem;
+  margin-bottom: 2rem;
+  color: #fff;
+  text-align: center;
+}
+
+.faq-item {
+  margin-bottom: 1rem;
+  border-bottom: 1px solid #444;
+}
+
+.faq-question {
+  background: none;
+  border: none;
+  width: 100%;
+  text-align: left;
+  font-size: 1.2rem;
+  padding: 1rem 0;
+  cursor: pointer;
+  font-weight: 600;
+  display: flex;
+  justify-content: space-between;
+  color: #4a90e2;
+}
+
+.faq-answer {
+  max-height: 0;
+  overflow: hidden;
+  transition: max-height 0.3s ease;
+  color: #bbb;
+  padding-left: 1rem;
+}
+
+.faq-item.active .faq-answer {
+  max-height: 150px;
+  padding-top: 0.5rem;
+}
+
+.arrow {
+  transition: transform 0.3s ease;
+}
+
+.faq-item.active .arrow {
+  transform: rotate(180deg);
+}
+
+/* Feedback Section */
+.feedback {
+  max-width: 600px;
+  margin: 3rem auto;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.feedback h2 {
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-size: 2.5rem;
+}
+
+.feedback form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.feedback input,
+.feedback textarea {
+  padding: 0.75rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font-size: 1rem;
+  resize: vertical;
+  background: #222;
+  color: #eee;
+  transition: border-color 0.3s ease;
+}
+
+.feedback input::placeholder,
+.feedback textarea::placeholder {
+  color: #888;
+}
+
+.feedback input:focus,
+.feedback textarea:focus {
+  border-color: #4a90e2;
+  outline: none;
+  background: #1a1a1a;
+}
+
+.feedback button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.85rem;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.feedback button:hover {
+  background: #357abd;
+}
+
+/* Contact Section */
+.contact {
+  max-width: 600px;
+  margin: 3rem auto 5rem;
+  padding: 0 1rem;
+  text-align: center;
+}
+
+.contact h2 {
+  margin-bottom: 1.5rem;
+  color: #fff;
+  font-size: 2.5rem;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.contact input,
+.contact textarea {
+  padding: 0.75rem;
+  border: 1px solid #555;
+  border-radius: 6px;
+  font-size: 1rem;
+  resize: vertical;
+  background: #222;
+  color: #eee;
+  transition: border-color 0.3s ease;
+}
+
+.contact input::placeholder,
+.contact textarea::placeholder {
+  color: #888;
+}
+
+.contact input:focus,
+.contact textarea:focus {
+  border-color: #4a90e2;
+  outline: none;
+  background: #1a1a1a;
+}
+
+.contact button {
+  background: #4a90e2;
+  color: white;
+  border: none;
+  padding: 0.85rem;
+  font-size: 1.1rem;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 600;
+  transition: background-color 0.3s ease;
+}
+
+.contact button:hover {
+  background: #357abd;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem 0;
+  background: #1f1f1f;
+  color: #777;
+  font-size: 0.9rem;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .hero {
+    flex-direction: column;
+  }
+  .pricing-cards {
+    flex-direction: column;
+    align-items: center;
+  }
+  .feature-list {
+    flex-direction: column;
+    align-items: center;
+  }
+}
